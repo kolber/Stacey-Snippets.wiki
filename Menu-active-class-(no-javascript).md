@@ -1,4 +1,3 @@
-## Menu active class (no javascript)
 By @o-l-e
 
 Found a way of adding active class to menu items even when at a lower children level using the is_current variable in Stacey 3. Note that i am not rendering the sub levels as lists, only adding an "active" class to the top level menu link (Projects), even if in a deeper level within "Projects". Adding the active class partial to lower levels will also work. 
