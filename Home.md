@@ -1,7 +1,7 @@
 Welcome to the Stacey-Snippets wiki!
 ====================================
 
-[[Project page teasers]]
+[[Page teasers]]
 
 [[Menu active class (no javascript)]]
 
