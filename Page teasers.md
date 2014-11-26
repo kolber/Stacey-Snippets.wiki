@@ -54,7 +54,8 @@ Then place the following in your index.html:
 	{% endif %}
 
 You can of course use only one teaser, and skip the 2 and 3 and just name the variable "teaser". Or, you can create as many teasers as you want. 
-I tried to simplify it slightly by creating a partial named teaser.html like so:
+
+I also tried to simplify it slightly by creating a partial named teaser.html like so:
 
 	<a href="{{page.url}}">
 		<img src="{{page.thumb.url}}" />
@@ -62,7 +63,7 @@ I tried to simplify it slightly by creating a partial named teaser.html like so:
 		<p>{{page.date}}</p>
 	</a>
 
-This shortened the index.hmtl code a bit:
+This shortened the index.html code a bit:
 
     {% if page.teaser1 %}
     	{% block teaser1 %}
