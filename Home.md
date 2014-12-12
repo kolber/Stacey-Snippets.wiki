@@ -1,8 +1,10 @@
 Welcome to the Stacey-Snippets wiki!
 ====================================
 
-[[Page teasers]]
-
 [[Menu active class (no javascript)]]
 
+[[Page teasers]]
+
 [[Recursive Menu]]
+
+[[Variation on Page Teasers]]
