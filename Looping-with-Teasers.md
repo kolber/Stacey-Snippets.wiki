@@ -1,3 +1,5 @@
+By @pbatts
+
 To render a Teaser loop after the initial loop is complete.
 
     {% block content %}
