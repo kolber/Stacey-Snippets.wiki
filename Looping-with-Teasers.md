@@ -1,4 +1,4 @@
-To render a Teaser after the initial loop is complete.
+To render a Teaser loop after the initial loop is complete.
 
     {% block content %}
     {% if page.children %}
@@ -15,7 +15,7 @@ To render a Teaser after the initial loop is complete.
     {% endblock %}
     {% endif %}
 
-To render the Teaser within the initial loop.
+To render the Teaser loop within the initial loop.
 
     {% block content %}
     {% if page.children %}
