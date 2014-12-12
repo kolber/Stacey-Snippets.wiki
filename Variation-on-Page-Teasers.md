@@ -1,3 +1,5 @@
+By @pbatts
+
 This is a variation on the very powerful "Page Teasers" snippet by @o-l-e
 
 With this very powerful snippet it is possible to pull-in <em>any</em> <code>key: value</code> from <em>any</em> <code>.txt/.yml</code> data file into <em>any</em> <code>template</code> within a site, effectively reusing  <em>any</em> content.
@@ -40,7 +42,6 @@ When rendering the <code>example_page</code> in a browser with the link, <code>h
 Looking at the directory structure above, it is important to note, the <code>example_page</code> will be rendered using the template <code>template_x.html</code> while <code>project_z</code> would be rendered using the template <code>project_z.html</code>.
 
 Also, within this example, we could have pulled-in <em>any</em>, and as many, <code>key: value</code>'s defined in the <code>project_z.yml</code> data file into <code>example_page</code> as we desired.
-
 
 
 
