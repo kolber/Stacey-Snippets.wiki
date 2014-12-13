@@ -39,7 +39,7 @@ When rendering the <code>example_page</code> in a browser with the link, <code>h
 
 <code>blurb</code> is defined in the <code>projects/special_projects/project_z/project_z.yml</code> file with the <code>key: value</code> pair <code>info: blurb</code>.
 
-Looking at the directory structure above, it is important to note, the <code>example_page</code> will be rendered using the template <code>template_x.html</code> while <code>project_z</code> would be rendered using the template <code>project_z.html</code>.
+Looking at the directory structure above, it is important to note, the <code>example_page</code> will be rendered using the template <code>template_x.html</code> while <code>project_z</code> would be rendered using the template <code>project_z.html</code> or by <code>default.html</code> if <code>project_z.html</code> does not exist.
 
 Also, within this example, we could have pulled-in <em>any</em>, and as many, <code>key: value</code>'s defined in the <code>project_z.yml</code> data file into <code>example_page</code> as we desired.
 
