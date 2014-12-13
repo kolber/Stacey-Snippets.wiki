@@ -29,7 +29,7 @@ Place the following code in any <code>template</code>. For this example we will 
     {% if page.duplicate_content %}
     	{% block duplicate_content_project_z %}
     	    {% set page = get(page.duplicate_content.project_z) %}
-	        <div>{{page.root_path}}{{page.info}}</div>
+	        <div>{{page.info}}</div>
     	{% endblock %}
     {% endif %}
 
