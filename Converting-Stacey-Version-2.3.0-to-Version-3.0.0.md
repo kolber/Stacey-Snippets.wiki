@@ -1,3 +1,5 @@
+By @pbatts
+
 Converting Stacey Version 2.3.0 to Version 3.0.0
 
 If you are already using Stacey version 2.3.0 and want to make the switch to version 3.0.0 it will take a little work but it can be done. Don’t worry, if you have custom templates that you've worked so hard on, you will not lose a thing. All of your hard work will be preserved. In the end you will have new found power in the Twig templating language that is at the heart of the new version of Stacey.
