@@ -1,4 +1,4 @@
-by @pbatts
+By @pbatts
 
 <h3>Hiding Empty 'Next project' and 'Previous project' Links</h3>
 
