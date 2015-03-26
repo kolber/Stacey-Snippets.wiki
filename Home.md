@@ -2,7 +2,7 @@ Welcome to the Stacey-Snippets wiki!
 ====================================
 [[Converting Stacey Version 2.3.0 to Version 3.0.0]]
 
-[[Hiding empty Next project and Previous project links]]
+[[Hiding Empty "Next project" and "Previous project" Links]]
 
 [[Implementing Two Separate Project Directories]]
 
