@@ -1,3 +1,5 @@
+by @pbatts
+
 <h3>Hiding Empty 'Next project' and 'Previous project' Links</h3>
 
 In Stacey V3.0.0 the first project page in a collection will display and empty `Previous project` link. And the last project page in a collection will display and empty `Next project` link. This will hide those links.
