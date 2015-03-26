@@ -1,4 +1,4 @@
-by @ pbatts
+By @pbatts
 
 <h3>Implementing Two Separate Project Directories</h3>
 
