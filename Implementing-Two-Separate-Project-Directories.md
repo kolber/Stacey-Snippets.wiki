@@ -1,3 +1,5 @@
+by @ pbatts
+
 <h3>Implementing Two Separate Project Directories</h3>
 
 The outline below will allow for the implementation of two separate project directories. The end result will be two new navigation points, in the sidebar navigation, for the two new project directories, and a new Home page. For the purpose of this exercise, the names of the two new directories will be Artwork and News.
